@@ -180,6 +180,8 @@ a:hover { color: var(--ink); }
 .report-body p, .report-body ul { margin: 0; font-size: .97rem; }
 .report-body ul { padding-left: 18px; }
 .report-body li + li { margin-top: 6px; }
+.report-body p + p { margin-top: 10px; }
+.report-body .next b { color: var(--pitch); }
 .group-title { font-family: var(--serif); font-size: 1.6rem; margin: 56px 0 18px; }
 .group-title:first-child { margin-top: 0; }
 
